@@ -1,30 +1,25 @@
-// 1) Import statements(required if needed)
-import './App.css';
-import PortfoliaCard from './Components/PortfolioCard';
+import "./App.css";
 
-// import WelcomeMessage from "./WelcomeMessage"
-// 2)component  Function(always start with capital letter )
 function App() {
-  // 3) javascript logic
-
-  // const message = "logic return"
-  return(
-    // 4)return JSX(UI)
+  return (
     <div className="App">
-      <PortfoliaCard/>
-    {/* <h1>{message}</h1> */}
-    {/* <WelcomeMessage/>
-    <WelcomeMessage/> */}
-
-  </div>
-)
+      <h1>Product showcase</h1>
+      <p> Welcome to our amazing store</p>
+      <div className="product-card">
+        <img src="src/assets/hero.png" alt="Gaming Laptop"/>
+        <h3>Gaming Laptop Pro</h3>
+        <p>High-performance laptop for gaming</p>
+        <span className="price">$1212 </span>
+        <button>Add to Cart</button>
+      </div>
+      <div className="product-card">
+        <img src="src/assets/hero.png" alt="Gaming Laptop"/>
+        <h3>smartphone ultra Pro</h3>
+        <p>High-performance laptop for gaming</p>
+        <span className="price">$22212 </span>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  );
 }
-// 5) Export so other files can use It.
-
-
-export default App
-
-// 1) portfolio card
-// 2) avatar(profile image)
-// 3)personal info(name role location)
-// 4) Bio(description txt)
+export default App;
