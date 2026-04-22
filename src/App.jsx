@@ -1,24 +1,23 @@
 import "./App.css";
 
+
+
+// export default ProductCard;
 function App() {
+  const productName = "Gaming Mobile";
+  const productPrice = 4299;
+  const productDescription = "High-performace laptop for gaming";
+  const isOnSale = true;
+  const productImage = "/data/tutedudereact/src/assets/hero.png";
+  const productId = "laptop-001";
   return (
     <div className="App">
-      <h1>Product showcase</h1>
-      <p> Welcome to our amazing store</p>
-      <div className="product-card">
-        <img src="src/assets/hero.png" alt="Gaming Laptop"/>
-        <h3>Gaming Laptop Pro</h3>
-        <p>High-performance laptop for gaming</p>
-        <span className="price">$1212 </span>
-        <button>Add to Cart</button>
-      </div>
-      <div className="product-card">
-        <img src="src/assets/hero.png" alt="Gaming Laptop"/>
-        <h3>smartphone ultra Pro</h3>
-        <p>High-performance laptop for gaming</p>
-        <span className="price">$22212 </span>
-        <button>Add to Cart</button>
-      </div>
+      <h1> Product Showcase</h1>
+      <Section title="Our Products">
+        {products?.map((product) => (
+          <ProductCart key={product.id} {...product} />
+        ))}
+      </Section>
     </div>
   );
 }
